@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Enigma</title>
+        <link href='https://fonts.googleapis.com/css?family=Agbalumo' rel='stylesheet'>
+        <link href='https://fonts.googleapis.com/css?family=Aclonica' rel='stylesheet'>
+        <script type="text/javascript" src="myjS.js"></script>
+        <link rel="stylesheet" href="style.css">
+        <title>The Enigma Inn</title>
+    </head>
+
+    <body class="body">
+        <button class="tablink" onclick="openPage('Home', this, 'blue')" id="defaultOpen">Home</button>
+        <button class="tablink" onclick="openPage('about', this, 'blue')">About</button>
+        <button class="tablink" onclick="openPage('menu', this, 'blue')">Menu</button>
+        
+        <div id="Home" class="tabcontent">
+          
+            <div class="Home">
+                <img src="newPage.jpg" width="100%">
+                 <button class="btn" onclick="document.getElementById('id01').style.display='block'" style="width:auto;">Book now</button>
+            </div>
+
+            <br>
+            
+            <div class="scroll-container">
+                <img src="rest2.png" alt="The enigma inn" width="600" height="400">
+                <img src="kitchen.jpeg" alt="The enigma inn" width="600" height="400">
+                <img src="dish.png" alt="The enigma inn" width="600" height="400">
+            </div>
+            
+            <br>
+            
+            <!--Booking form-->
+            <div id="id01" class="modal">
+                <span onclick="document.getElementById('id01').style.display='none'" class="close" title="Close Modal">&times;</span>
+                <form class="modal-content" action="index.php" method="post">
+                <div class="container">
+                    <h1>Book now</h1>
+                    <p>Please fill this form to reserve table.</p>
+                    <hr>
+                    <label for="Firstname"><b>First name</b></label>
+                    <input type="text" placeholder="ex: Mary" name="Fname" required>
+
+                    <label for="Lastname"><b>Last name</b></label>
+                    <input type="text" placeholder="ex: Whitlock" name="Lname" required>
+
+                    <label for="Phonenumber"><b>Phone number</b></label>
+                    <input type="text" placeholder="ex: 55555-55555" name="Phno" value="+91" required>
+
+                    <label for="email"><b>Email</b></label>
+                    <input type="text" placeholder="ex: myname@gmail.com" name="email">
+
+                    <label for="select date"><b>Select date:</b></label>
+                    <input type="date" id="selectdate" name="Selectdate">
+                    
+                    <label for="select time"><b>Time</b></label>
+                    <input type="time" id="myTime" value="20:15:00" name="Seelecttime"><br><br>
+
+                    <label for="quantity"><b>Number of guest:</b></label>
+                    <input type="number" id="quantity" name="quantity" min="1" max="15"><br><br>
+
+                    <label for="quantity"><b>Enter table number:</b></label>
+                    <input type="number" id="quantity" name="table" min="1" max="10">
+
+                    <hr>
+
+                    <div class="clearfix">
+                        <button type="button"  onclick="document.getElementById('id01').style.display='none'" class="cancelbtn">Cancel</button>
+                        <button type="submit" class="signupbtn">Book</button>
+                    </div>
+                </form>
+                </div>
+            </div>
+        </div>
+        
+        <div id="about" class="tabcontent">
+          <h3 style="font-family: 'Aclonica'; font-size: 200%;">About</h3>
+          <div>
+            <div class="content">
+                <img src="rest1.png" alt="Snow" style="width:100%;">
+                <div class="center" style="font-family: 'Agbalumo'; font-size: 20px; color: white; text-shadow: 2px 2px 4px #000;">
+                     Nestled in the heart of the city, The Enigma Inn offers a unique dining experience that combines exceptional cuisine with an enchanting atmosphere. Our restaurant is dedicated to providing our guests with a memorable experience, from our carefully curated menu to our attentive service. Whether you are here for a casual meal, a special occasion, or a private event, The Enigma Inn is the perfect destination. Join us and discover the mystery and charm that make The Enigma Inn a truly extraordinary place to dine.
+                </div>
+            </div>
+            <main>
+
+              <section id="our-story">
+                  <div class="container">
+                      <h2>Our Story</h2>
+                      <p>The Enigma Inn was founded in 2024 by Breaker team.  We started with a vision to "HEALTH IS WEALTH". Since then, we have been dedicated to serving delicious food and creating memorable experiences for our guests.</p>
+                  </div>
+              </section>
+              
+              <section id="culinary-philosophy">
+                  <div class="container">
+                      <h2>Culinary Philosophy</h2>
+                      <p>At The Enigma Inn we specialize in mainly sweets cuisine, crafted with locally sourced ingredients and inspired by Umadi.Our menu features a variety of dishes, from traditional favorites to innovative creations.</p>
+                  </div>
+              </section>
+              
+              <section id="dining-experience">
+                  <div class="container">
+                      <h2>Dining Experience</h2>
+                      <p>Step into our restaurant and experience . Whether you're celebrating a special occasion or enjoying a casual meal with friends and family, our attentive staff ensures a memorable dining experience from start to finish.</p>
+                  </div>
+              </section>
+              
+              <section id="location">
+                  <div class="container">
+                      <h2>Location</h2>
+                      <p>We are located at:</p>
+                      <p>123 Main Street<br>
+                      [Bagalkote,karnatak,587201]</p>
+                      <p>For inquiries or reservations, please contact us at:</p>
+                      <p>Email: kshama@gmail.com<br>
+                      Phone: +919999999999</p>
+                  </div>
+              </section>
+              
+              <section id="map">
+                <div class="container" style="text-align: center;">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d34274894.96072326!2d93.80620739921181!3d42.139641910274854!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc7790530e7ee45%3A0x16ff97018684a087!2sBasaveshwar%20Engineering%20College!5e0!3m2!1sen!2sin!4v1719838705199!5m2!1sen!2sin" alt="The Enigma Inn location" width="300" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </section>
+              
+              <section id="reservation">
+                  <div class="container">
+                      <h2>Make a Reservation</h2>
+                      <p>Ready to experience Restaurant Name? Reserve your table now to enjoy our delicious cuisine and warm hospitality.</p>
+                  </div>
+              </section>
+
+              <section id="rating">
+                <div class="container">
+                    <h1>Submit review</h1>
+                    <input type="number" id="reviewScore" placeholder="Enter review score (1-5)" min="1" max="5">
+                    <div class="btsub">
+                    <button onclick="displayImages()">Submit</button>
+                    <div id="imagesContainer"></div>
+                  </div>
+                </div>
+              </section>
+              
+          </main>
+          <footer>
+            <div class="container" style="color: white;">
+                <p>&copy; 2024 The Enigma Inn. All rights reserved.</p>
+            </div>
+          </footer> 
+          </div>
+        </div>
+        
+        <div id="menu" class="tabcontent">
+          <h3 style="font-family: 'Aclonica'; font-size: 200%;">Menu Gallery</h3>
+          <div class="responsive">
+            <div class="gallery">
+              <a target="_blank" href="menu1.png">
+                <img src="menu1.png" alt="Food menu">
+              </a>
+            </div>
+          </div>
+
+          <div class="responsive">
+            <div class="gallery">
+              <a target="_blank" href="menu2.png">
+                <img src="menu2.png" alt="Food menu">
+              </a>
+            </div>
+          </div>
+
+          <div class="responsive">
+            <div class="gallery">
+              <a target="_blank" href="food3.png">
+                <img src="food3.png" alt="Food menu">
+              </a>
+            </div>
+          </div>
+
+          <div class="responsive">
+            <div class="gallery">
+              <a target="_blank" href="food4.png">
+                <img src="food4.png" alt="Food menu">
+              </a>
+            </div>
+          </div>
+
+          <div class="responsive">
+            <div class="gallery">
+              <a target="_blank" href="food5.png">
+                <img src="food5.png" alt="Food menu">
+              </a>
+            </div>
+          </div>
+          
+          <div class="clearfix"></div>
+        </div>
+
+        <script src="https://cdn.botpress.cloud/webchat/v1/inject.js"></script>
+<script src="https://mediafiles.botpress.cloud/8ba53030-06c7-484a-8e07-332a69d34d75/webchat/config.js" defer></script>
+        
+    </body>
+</html>
